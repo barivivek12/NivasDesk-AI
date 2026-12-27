@@ -1,7 +1,7 @@
 import os
+from dotenv import load_dotenv
 from notion_client import Client
 from tenacity import retry, stop_after_attempt, wait_exponential
-from dotenv import load_dotenv
 
 load_dotenv()
 
@@ -18,10 +18,10 @@ def sync_ticket_to_notion(ticket_id: str, ticket: dict, is_duplicate: bool = Fal
         properties={
             "Ticket ID": {"title": [{"text": {"content": ticket_id}}]},
             "Room": {"rich_text": [{"text": {"content": ticket.get("room_number") or "Missing"}}]},
-            "Block": {"select": {"name": block_label}},
-            "Category": {"select": {"name": ticket["category"]}},
-            "Urgency": {"select": {"name": ticket["urgency"]}},
-            "Status": {"select": {"name": status_label}},
+            "Block": {"rich_text": [{"text": {"content": block_label}}]},
+            "Category": {"rich_text": [{"text": {"content": ticket["category"]}}]},
+            "Urgency": {"rich_text": [{"text": {"content": ticket["urgency"]}}]},
+            "Status": {"rich_text": [{"text": {"content": status_label}}]},
             "Summary": {"rich_text": [{"text": {"content": ticket["english_summary"]}}]},
         },
     )
