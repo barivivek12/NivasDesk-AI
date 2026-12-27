@@ -1,0 +1,113 @@
+{
+  "version": "v1",
+  "dataset_size": 50,
+  "room_accuracy_pct": 100.0,
+  "category_accuracy_pct": 100.0,
+  "urgency_accuracy_pct": 56.0,
+  "overall_field_accuracy_pct": 85.33,
+  "avg_latency_ms": 2943.84,
+  "total_estimated_cost_usd": 0.002223,
+  "failure_count": 22,
+  "sample_failures": [
+    {
+      "id": 2,
+      "text": "wifi not working in B-210 from yesterday night cant attend online class",
+      "expected": {
+        "room_number": "210",
+        "block": "B",
+        "category": "Wi-Fi",
+        "urgency": "Medium"
+      },
+      "predicted": {
+        "room_number": "210",
+        "block": "B",
+        "category": "Wi-Fi",
+        "urgency": "High",
+        "confidence_score": 0.95,
+        "english_summary": "The Wi-Fi in room B-210 has been down since last night, disrupting online classes.",
+        "resident_reply_draft": "Hello, we have received your complaint regarding the Wi-Fi in room B-210 and our technical team is looking into it.",
+        "vendor_dispatch_draft": "Please check and repair the Wi-Fi router for room B-210 as soon as possible."
+      }
+    },
+    {
+      "id": 4,
+      "text": "corridor near 2nd floor stairs very dirty garbage overflowing",
+      "expected": {
+        "room_number": null,
+        "block": null,
+        "category": "Housekeeping",
+        "urgency": "Low"
+      },
+      "predicted": {
+        "room_number": null,
+        "block": null,
+        "category": "Housekeeping",
+        "urgency": "Medium",
+        "confidence_score": 0.65,
+        "english_summary": "The corridor near the second floor stairs is very dirty with overflowing garbage.",
+        "resident_reply_draft": "Thank you for bringing this to our attention. Our housekeeping team has been notified to clean the second-floor corridor immediately.",
+        "vendor_dispatch_draft": "Please clean up the overflowing garbage and sweep the corridor near the 2nd-floor stairs urgently."
+      }
+    },
+    {
+      "id": 8,
+      "text": "ac water dripping on bed room 501 block b",
+      "expected": {
+        "room_number": "501",
+        "block": "B",
+        "category": "Plumbing",
+        "urgency": "Medium"
+      },
+      "predicted": {
+        "room_number": "501",
+        "block": "B",
+        "category": "Plumbing",
+        "urgency": "High",
+        "confidence_score": 0.95,
+        "english_summary": "Air conditioner water is dripping onto the bed in room 501 of block B.",
+        "resident_reply_draft": "Hello, we have received your complaint regarding the AC water leakage in room 501 and maintenance has been notified.",
+        "vendor_dispatch_draft": "Check and fix AC unit leak dripping onto bed in room 501, block B."
+      }
+    },
+    {
+      "id": 10,
+      "text": "pls clean room 208 today afternoon",
+      "expected": {
+        "room_number": "208",
+        "block": null,
+        "category": "Housekeeping",
+        "urgency": "Low"
+      },
+      "predicted": {
+        "room_number": "208",
+        "block": null,
+        "category": "Housekeeping",
+        "urgency": "Medium",
+        "confidence_score": 0.85,
+        "english_summary": "The resident in room 208 requested housekeeping cleaning this afternoon.",
+        "resident_reply_draft": "Hello, we have received your request for cleaning room 208 this afternoon.",
+        "vendor_dispatch_draft": "Please visit room 208 this afternoon for housekeeping."
+      }
+    },
+    {
+      "id": 11,
+      "text": "flush tank broken in 114 c block",
+      "expected": {
+        "room_number": "114",
+        "block": "C",
+        "category": "Plumbing",
+        "urgency": "Medium"
+      },
+      "predicted": {
+        "room_number": "114",
+        "block": "C",
+        "category": "Plumbing",
+        "urgency": "High",
+        "confidence_score": 0.95,
+        "english_summary": "The flush tank in room 114, block C is broken.",
+        "resident_reply_draft": "We have received your plumbing complaint regarding the broken flush tank in room 114, block C, and a technician will be sent shortly.",
+        "vendor_dispatch_draft": "Please repair the broken flush tank in room 114, block C."
+      }
+    }
+  ]
+}
